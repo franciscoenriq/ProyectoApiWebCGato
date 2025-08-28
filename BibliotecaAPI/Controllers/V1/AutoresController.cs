@@ -58,7 +58,7 @@ namespace BibliotecaAPI.Controllers.V1
         }
         [HttpGet(Name ="ObtenerAutoresV1")]
         [AllowAnonymous]
-        //[OutputCache(Tags = [cache])]
+        [OutputCache(Tags = [cache])]
         [ServiceFilter<MiFiltroDeAccion>()]
         [FiltroAgregarCabeceras("accion","obtener-autores")]
         [ServiceFilter<HATEOASAutoresAttribute>()]  
@@ -77,7 +77,7 @@ namespace BibliotecaAPI.Controllers.V1
         [EndpointDescription("holaaaa")]
         [ProducesResponseType<AutorConLibros>(StatusCodes.Status200OK)]
         [ProducesResponseType(StatusCodes.Status404NotFound)]
-        //[OutputCache(Tags = [cache])]
+        [OutputCache(Tags = [cache])]
         [ServiceFilter<HATEOASAutorAttribute>()]
         public async Task<ActionResult<AutorConLibros>> Get([Description("Id del autor")]int id)
         {

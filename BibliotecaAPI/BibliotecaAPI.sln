@@ -5,6 +5,8 @@ VisualStudioVersion = 17.12.35527.113
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BibliotecaAPI", "BibliotecaAPI.csproj", "{040EBF4C-3375-4972-8B12-FD8A6373239B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BibliotecaApiTests", "..\BibliotecaApiTests\BibliotecaApiTests.csproj", "{A7E316CC-9E1A-4C2D-86EB-E958F848EBA3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,8 +17,15 @@ Global
 		{040EBF4C-3375-4972-8B12-FD8A6373239B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{040EBF4C-3375-4972-8B12-FD8A6373239B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{040EBF4C-3375-4972-8B12-FD8A6373239B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7E316CC-9E1A-4C2D-86EB-E958F848EBA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7E316CC-9E1A-4C2D-86EB-E958F848EBA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7E316CC-9E1A-4C2D-86EB-E958F848EBA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7E316CC-9E1A-4C2D-86EB-E958F848EBA3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A148DC09-9742-49C0-A24E-F78BA4C44B61}
 	EndGlobalSection
 EndGlobal
