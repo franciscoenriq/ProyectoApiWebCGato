@@ -62,6 +62,10 @@ builder.Services.AddHttpContextAccessor();
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
+
+
+
+
 // 2. Registrar IdentityCore y decirle que use ese DbContext
 builder.Services.AddIdentityCore<Usuario>()
     .AddEntityFrameworkStores<ApplicationDbContext>()
@@ -107,9 +111,6 @@ builder.Services.AddSingleton<ServicioSingleton>();
 builder.Services.AddSingleton<IRepositorioValores, RepositorioValores>();
 builder.Services.AddControllers().AddJsonOptions(opciones =>
     opciones.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles);
-// automaticamente , adddbcontext lo registra automaticamente como scoped. 
-builder.Services.AddDbContext<ApplicationDbContext>(opciones =>
-    opciones.UseSqlServer("name=DefaultConnection"));
 
 builder.Services.AddControllers(opciones =>
     {
@@ -270,3 +271,5 @@ app.UseExceptionHandler(exceptionHandlerApp => exceptionHandlerApp.Run(async con
 
 
      app.Run();
+
+    public partial class Program { }
